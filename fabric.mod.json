@@ -1,1 +1,20 @@
-{"schemaVersion": 1, "id": "minion_portal", "version": "6.0.0", "name": "Портальный шар", "environment": "*", "depends": {"minecraft": "1.21.11", "fabricloader": ">=0.18.2", "fabric-api": "*"}, "entrypoints": {"main": ["minionai.MinionAI"], "client": ["minionai.client.PanelClient", "minionai.client.BloxClient"]}, "mixins": ["minionai.mixins.json"]}
+{
+  "schemaVersion": 1,
+  "id": "bloxarsenal",
+  "version": "${version}",
+  "name": "Blox Arsenal",
+  "description": "A weapon expansion mod. First feature: a homemade bow and crossbow sight.",
+  "authors": ["Blox Arsenal Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.bloxarsenal.BloxArsenal"],
+    "client": ["com.bloxarsenal.client.BloxArsenalClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.7"
+  }
+}
