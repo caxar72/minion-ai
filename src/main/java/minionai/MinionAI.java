@@ -1,5 +1,6 @@
 package minionai;
 
+import minionai.mixin.MobAccessor;
 import java.util.Comparator;
 import java.util.EnumSet;
 import net.fabricmc.api.ModInitializer;
