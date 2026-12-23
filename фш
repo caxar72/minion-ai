@@ -1,0 +1,38 @@
+
+package com.bloxarsenal;
+
+import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
+
+public class BloxArsenal implements ModInitializer {
+
+    public static final String MOD_ID = "blox_arsenal";
+
+    public static final Item HOMEMADE_SIGHT = new Item(
+        new Item.Properties()
+    );
+
+    @Override
+    public void onInitialize() {
+
+        Registry.register(
+            Registries.ITEM,
+            ResourceLocation.fromNamespaceAndPath(
+                MOD_ID,
+                "homemade_sight"
+            ),
+            HOMEMADE_SIGHT
+        );
+
+        ItemGroupEvents.modifyEntriesEvent(
+            CreativeModeTabs.TOOLS_AND_UTILITIES
+        ).register(entries ->
+            entries.accept(HOMEMADE_SIGHT)
+        );
+    }
+}
